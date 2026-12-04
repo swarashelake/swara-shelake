@@ -56,3 +56,9 @@ I'm a Computer Science student passionate about technology, programming and soft
 </p>
 
 
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight)
+
+
