@@ -36,3 +36,10 @@ I'm a Computer Science student passionate about technology, programming and soft
 - GitHub: Add your GitHub profile link
 
 **"Learning, Building and Growing Through Code."**
+
+## 🛠️ Languages and Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode" />
+</p>
+
